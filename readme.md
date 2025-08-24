@@ -1,0 +1,1 @@
+Today practing what i read all this week.
